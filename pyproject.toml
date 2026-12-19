@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cargotrust"
+version = "0.1.0"
+description = "Pré-contrôle anti-fraude documentaire et anti-BEC pour la chaîne logistique portuaire (prototype)."
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = [
+  "pypdf>=6",
+  "pdfplumber>=0.11",
+  "PyMuPDF>=1.24",
+  "rapidfuzz>=3",
+  "reportlab>=4",
+  "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.30"]
+llm = ["anthropic"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+cargotrust = "cargotrust.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cargotrust*", "synthetic*", "eval*"]
+
+[tool.setuptools.package-data]
+cargotrust = ["config/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

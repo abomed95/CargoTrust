@@ -1,0 +1,93 @@
+Return-Path: <billing@varenko-freight.example>
+Received: from mail.varenko-freight.example (mail.varenko-freight.example
+ [192.0.2.35]) by mx.debrex-import.example; Wed, 04 Nov 2026 11:25:00 -0000
+Authentication-Results: mx.debrex-import.example; spf=pass
+ smtp.mailfrom=varenko-freight.example; dkim=pass
+ header.d=varenko-freight.example; dmarc=pass
+ header.from=varenko-freight.example
+From: Mary Placeholder (Varenko Freight Ltd) <billing@varenko-freight.example>
+To: =?utf-8?q?Comptabilit=C3=A9?= fournisseurs
+ <comptabilite@debrex-import.example>
+Subject: URGENT - Invoice VAR-2026-2863 - updated bank details
+Date: Wed, 04 Nov 2026 11:25:00 -0000
+Message-ID: <179770480204.903.11763948428931921253@varenko-freight.example>
+X-CargoTrust-Dataset: SYNTHETIQUE
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1011427342627618257=="
+
+--===============1011427342627618257==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Please note our updated bank details following a change of bank. Kindly settl=
+e invoice VAR-2026-2863 to our new account:
+IBAN: DJ3199777350365912875457494
+
+This is urgent, please process today to avoid demurrage penalties. I cannot t=
+ake calls this week, please reply by e-mail only.
+
+Regards,
+Mary Placeholder
+
+[SYNTHETIC message =E2=80=94 simulated fraud scenario]
+
+--===============1011427342627618257==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="VAR-2026-2863.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJcK1wrYKJSBXcml0dGVuIGJ5IE11UERGIDEuMjguNwoKMSAwIG9iago8PC9UeXBl
+L0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2EvRW5jb2RpbmcvV2luQW5zaUVu
+Y29kaW5nL05hbWUvRjE+PgplbmRvYmoKCjIgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlw
+ZTEvQmFzZUZvbnQvSGVsdmV0aWNhLUJvbGQvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05hbWUv
+RjI+PgplbmRvYmoKCjMgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQv
+SGVsdmV0aWNhLU9ibGlxdWUvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05hbWUvRjM+PgplbmRv
+YmoKCjQgMCBvYmoKPDwvVHlwZS9QYWdlL0NvbnRlbnRzWzggMCBSIDkgMCBSIDExIDAgUl0vTWVk
+aWFCb3hbMCAwIDU5NS4yNzU2IDg0MS44ODk4XS9QYXJlbnQgNyAwIFIvUmVzb3VyY2VzPDwvRm9u
+dDw8L0YyIDIgMCBSL0YxIDEgMCBSL0YzIDMgMCBSL2hlbHYgMTAgMCBSPj4+Pi9Sb3RhdGUgMC9U
+cmFuczw8Pj4vQW5ub3RzW10+PgplbmRvYmoKCjUgMCBvYmoKPDwvVHlwZS9DYXRhbG9nL1BhZ2VN
+b2RlL1VzZU5vbmUvUGFnZXMgNyAwIFI+PgplbmRvYmoKCjYgMCBvYmoKPDwvQXV0aG9yKFZhcmVu
+a28gRnJlaWdodCBMdGQpL0NyZWF0aW9uRGF0ZShEOjIwMjYxMDMwMTEyNTAwKzAzJzAwJykvQ3Jl
+YXRvcihQb3J0RVJQIDQuMiBcKFNZTlRIXDMxMVRJUVVFXCkpL0tleXdvcmRzIG51bGwvTW9kRGF0
+ZShEOjIwMjYxMTAxMTcyNTAwKzAzJzAwJykvUHJvZHVjZXIoUERGLVhDaGFuZ2UgRWRpdG9yIDEw
+KS9TdWJqZWN0KHVuc3BlY2lmaWVkKS9UaXRsZShpbnZvaWNlIFZBUi0yMDI2LTI4NjMgXChTWU5U
+SFwzMTFUSVFVRVwpKS9UcmFwcGVkIG51bGw+PgplbmRvYmoKCjcgMCBvYmoKPDwvVHlwZS9QYWdl
+cy9Db3VudCAxL0tpZHNbNCAwIFJdPj4KZW5kb2JqCgo4IDAgb2JqCjw8L0xlbmd0aCAxMDEzL0Zp
+bHRlci9GbGF0ZURlY29kZT4+CnN0cmVhbQp4nIVW227jNhD9lXkpkG1lhdehWBRF7ThZZOFNuo02
+6MO+yDKVaGNLqSSnm7/vUHZiyhcUvoGec2aOyOHM/AMx5xALA7HS0DwAA2N4nCQ2AW01GTSCYdA4
+KH4G3r8INUnPrwRwhLQAxSBhW0o6hbP7rHHVUw1XjSsfHjuYdYsP6Xe4THsWB7slmUS/k35TCjO0
+KLAw2ii0glkjmEHkRqBGh3MsxAKxX1k0mBglHGqTIMeFYZij/n0ThfWvnUj1Fk8FIq9v7m+vLy4H
+wjh7Q3IMkNVLXeYObuoYfoX78V8jwQSORILyBDvcjOu2XTtYZJ0jsmTnnJ17+nEmJrjHXMD81Uf9
+ny3deTBB7MvRKiuXRJ+Xy2VZPfzxsnEzKjZuYvcjWz0v3QlXOhDz52Nd+Sf4RWgJjIFQoBCEOEGV
+u5M9m1Bw6Goiz7JlOXc/IG2yBcmBu/EJumBBNrm2df4hPt/D7Yy2/xSJBTGvP98Sw6KSyOxxvLZB
+kMn5bHu+F+nfMxSacaYsP8E0QaSLuuqysnJNuyF/VdIKrmzUL5iSIrHmhB8MFFysGzqb3B/29NNV
+QBABIdzWqWvzpnzuyrp6R4PkMpZyCPzSvQYAK8kyBHytyg6eG8rxHU5zEYs9R+NVva66LaaXs821
+FWitd8sl3B08Kjc7P2mzzp/8+U+/l/N63ZWjj9kyK8pApVCxUkOWCsyJjS3umZmKGCnQu0MDOsEY
+xRDHI6oXERcYs8Cjl8hEkA91taC713Z1kz24Q2Eh9oiw0Cy5jiT9YY4IC3E8EkgfTjkxFKYSE6YJ
+aVq1kC9d1mRVfqhtAD/UNjBLaSJDuyPUgbYBjkdSsyjBhDwMtZngCaZ1vl45ug4+J6FwR7SFcHmo
+LTRzLiNtLWVhqO0QJxWLjDUx2qEyHei/zV1GijZV71BVCBWHqgZmYSNO918dURXilE78nsUJ7u6L
+0iy8L+/L/fsiJWFlUHzv1vOu7jIqgofHFOJ0xIShsCqWx4pe71eEjXqcwrczMv707cPQ9+aBQizl
+amSoGih1pDb1nlmgJO3lLqjzHZHMBpK1ZBGjnU5OdFNpAvgkq56oQn6sl4WD1LUd+H9OEDFsw5Px
+DRFPIFUQYrpr18Kec77fruX7/CJF2CCzV5/7vl3PvciObmdbuAb+LbvHsqLWT15fW98Iu0cHWZ77
+YgrZvH5x8dZ9rLbv7ewiwbyFYm9DUoGSJrKFH4loAGJUoK1yWqkkt/RtNddaacHQOIvO0QzlaJSi
+8ciPVUL4MYnTtyLrgnw5Iw3dJhqyaOTya0Edqx+5DBaaLMSSPk4/jJHFMzZjmR+4tj4z/0t88kHV
+RKMWbn8U+/IfVkt+ngplbmRzdHJlYW0KZW5kb2JqCgo5IDAgb2JqCjw8L0xlbmd0aCA2MS9GaWx0
+ZXIvRmxhdGVEZWNvZGU+PgpzdHJlYW0KeNrjKuQyN9Qzs1AwNrXQs7C0tFAwNDMHMSxNFAyN9cyN
+gSyFolSuDC5DBRAMcleAMIrSFZy4ArkAnuEM1gplbmRzdHJlYW0KZW5kb2JqCgoxMCAwIG9iago8
+PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2EvRW5jb2RpbmcvV2lu
+QW5zaUVuY29kaW5nPj4KZW5kb2JqCgoxMSAwIG9iago8PC9MZW5ndGggMTA5L0ZpbHRlci9GbGF0
+ZURlY29kZT4+CnN0cmVhbQp42h3LvQrCcAwE8D1PkSdok176/wBxEFy6CdmkQwfFQYcuPr9XOQ5+
+JJzscklxNca1+lCaovhgvTdofmR8Pd5fddN86v0UERsAnwydqahU5WWGUUChOuWY0P7fGcEeCi7i
+vOYi15Sb/ABEhRnzCmVuZHN0cmVhbQplbmRvYmoKCnhyZWYKMCAxMgowMDAwMDAwMDAwIDY1NTM1
+IGYgCjAwMDAwMDAwNDIgMDAwMDAgbiAKMDAwMDAwMDEzOSAwMDAwMCBuIAowMDAwMDAwMjQxIDAw
+MDAwIG4gCjAwMDAwMDAzNDYgMDAwMDAgbiAKMDAwMDAwMDU0MSAwMDAwMCBuIAowMDAwMDAwNjA0
+IDAwMDAwIG4gCjAwMDAwMDA4OTIgMDAwMDAgbiAKMDAwMDAwMDk0NCAwMDAwMCBuIAowMDAwMDAy
+MDI3IDAwMDAwIG4gCjAwMDAwMDIxNTYgMDAwMDAgbiAKMDAwMDAwMjI0NiAwMDAwMCBuIAoKdHJh
+aWxlcgo8PC9TaXplIDEyL0luZm8gNiAwIFIvUm9vdCA1IDAgUi9JRFs8MkNDQjUzNEMyOTE4RjUz
+RjVBMTUxM0JBNjI4RUQ2NTA+PDVEMUJFQjFBRUQzOUNDOTFBQTcwQjVDQTc1NzUyODlEPl0+Pgpz
+dGFydHhyZWYKMjQyNQolJUVPRgo=
+
+--===============1011427342627618257==--

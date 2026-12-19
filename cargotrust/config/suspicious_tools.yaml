@@ -1,0 +1,29 @@
+# Logiciels dont la présence dans Producer/Creator indique une retouche probable.
+# Ce n'est PAS une preuve de fraude : ces outils ont des usages légitimes.
+editors:
+  - photoshop
+  - gimp
+  - ilovepdf
+  - smallpdf
+  - sejda
+  - pdfescape
+  - pdf-xchange editor
+  - foxit phantompdf
+  - foxit pdf editor
+  - nitro
+  - pdfelement
+  - acrobat pro
+  - pdf editor
+  - pdffiller
+  - libreoffice draw
+  - inkscape
+  - canva
+# Producteurs attendus pour des documents émis par des systèmes métier (exemples).
+business_producers:
+  - reportlab
+  - porterp
+  - sap
+  - oracle
+  - jasperreports
+  - crystal reports
+  - microsoft reporting services

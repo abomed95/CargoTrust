@@ -1,0 +1,93 @@
+Return-Path: <facturation@ilmartransit.example>
+Received: from mail.ilmartransit.example (mail.ilmartransit.example
+ [192.0.2.10]) by mx.debrex-import.example; Fri, 27 Nov 2026 12:00:00 -0000
+Authentication-Results: mx.debrex-import.example; spf=pass
+ smtp.mailfrom=ilmartransit.example; dkim=none header.d=ilmartransit.example;
+ dmarc=fail header.from=ilmartransit.example
+From: Fatouma =?utf-8?q?Mod=C3=A8le?= (Ilmar Transit SARL)
+ <facturation@ilmartransit.example>
+To: =?utf-8?q?Comptabilit=C3=A9?= fournisseurs
+ <comptabilite@debrex-import.example>
+Reply-To: paiements.ilmar@relay-mail.invalid
+Subject: URGENT =?utf-8?q?=E2=80=94_Facture_ILM-2026-2218_=E2=80=94?=
+ nouvelles =?utf-8?q?coordonn=C3=A9es?= bancaires
+Date: Fri, 27 Nov 2026 12:00:00 -0000
+Message-ID: <179770480220.903.14340808368244552233@ilmartransit.example>
+X-CargoTrust-Dataset: SYNTHETIQUE
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8709017356627964408=="
+
+--===============8709017356627964408==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bonjour,
+
+Suite =C3=A0 un audit de notre banque, nos coordonn=C3=A9es bancaires ont cha=
+ng=C3=A9. Merci de r=C3=A9gler la facture ILM-2026-2218 sur notre nouveau com=
+pte :
+IBAN : DJ8799777904679881695599571
+
+C'est urgent : le conteneur sera bloqu=C3=A9 au terminal si le paiement n'est=
+ pas re=C3=A7u aujourd'hui m=C3=AAme. Je suis en d=C3=A9placement et pas joig=
+nable par t=C3=A9l=C3=A9phone, merci de r=C3=A9pondre uniquement par e-mail.
+
+Cordialement,
+Fatouma Mod=C3=A8le
+
+[Message SYNTH=C3=89TIQUE =E2=80=94 sc=C3=A9nario de fraude simul=C3=A9]
+
+--===============8709017356627964408==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="ILM-2026-2218.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJcK1wrYKJSBXcml0dGVuIGJ5IE11UERGIDEuMjguNwoKMSAwIG9iago8PC9GMSAy
+IDAgUi9GMiAzIDAgUi9GMyA0IDAgUj4+CmVuZG9iagoKMiAwIG9iago8PC9UeXBlL0ZvbnQvU3Vi
+dHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2EvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05h
+bWUvRjE+PgplbmRvYmoKCjMgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZv
+bnQvSGVsdmV0aWNhLUJvbGQvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05hbWUvRjI+PgplbmRv
+YmoKCjQgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNh
+LU9ibGlxdWUvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05hbWUvRjM+PgplbmRvYmoKCjUgMCBv
+YmoKPDwvVHlwZS9QYWdlL0NvbnRlbnRzIDkgMCBSL01lZGlhQm94WzAgMCA1OTUuMjc1NiA4NDEu
+ODg5OF0vUGFyZW50IDggMCBSL1Jlc291cmNlczw8L0ZvbnQgMSAwIFIvUHJvY1NldFsvUERGL1Rl
+eHQvSW1hZ2VCL0ltYWdlQy9JbWFnZUldPj4vUm90YXRlIDAvVHJhbnM8PD4+Pj4KZW5kb2JqCgo2
+IDAgb2JqCjw8L1R5cGUvQ2F0YWxvZy9QYWdlTW9kZS9Vc2VOb25lL1BhZ2VzIDggMCBSPj4KZW5k
+b2JqCgo3IDAgb2JqCjw8L0F1dGhvcihJbG1hciBUcmFuc2l0IFNBUkwpL0NyZWF0aW9uRGF0ZShE
+OjIwMjYxMTI2MTIwMDAwKzAzJzAwJykvQ3JlYXRvcihQb3J0RVJQIDQuMiBcKFNZTlRIXDMxMVRJ
+UVVFXCkpL0tleXdvcmRzIG51bGwvTW9kRGF0ZShEOjIwMjYxMTI2MTIwMDAwKzAzJzAwJykvUHJv
+ZHVjZXIoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpL1N1YmplY3QodW5z
+cGVjaWZpZWQpL1RpdGxlKGludm9pY2UgSUxNLTIwMjYtMjIxOCBcKFNZTlRIXDMxMVRJUVVFXCkp
+L1RyYXBwZWQgbnVsbD4+CmVuZG9iagoKOCAwIG9iago8PC9UeXBlL1BhZ2VzL0NvdW50IDEvS2lk
+c1s1IDAgUl0+PgplbmRvYmoKCjkgMCBvYmoKPDwvRmlsdGVyWy9BU0NJSTg1RGVjb2RlL0ZsYXRl
+RGVjb2RlXS9MZW5ndGggMTE5Nj4+CnN0cmVhbQpHYXQlYmdRTDhbJjtLWkouSmJBK2dCJFtdVjMu
+c3UhWlI/LSM7OTdeVjJDYiFkLE5hQjVdaVtzcHVyQ0M0Mk1CLCQ7LSQhb1tlVGVbIUovQl8lMUNk
+RTxeQHNfPCFOWGFybCEzLlFkYVoqMl8sOzdrJls2ISlILTZmLCRHIiVnKSNGJ2U1PD1gKC83Mkoz
+XU88ZHRcOzZpITdsQTMhUmxORU06R0gzO2ZFOjRVVj1LbHEoJVltcS06Mjk4SDMyPS9MX2trW0ZI
+M1UxXTlHbS1VbWVZZi4yTV1vITJeSSkvT0ticytXcSlkImtbRF8tOTxuKS5PQzlrVHFQRVZRPysz
+NVMsTWFabm9aMzVWamhqNjYjQXFRaj90PjAtJDcjOFs6WkVQI2FGSkw7SmklNDpXamJpVWlPN1tR
+RE5OMmpVIjJsUkhyLWE8R2lhWCwyKjxMRyUkM3FHIVJdc1JeL0JPPGNnUV5sSlRXVSQ/L1hsOzsr
+aEolL2thSVdrdEQsUz0/O1BJcUBycWo1aEkkNUIyNmtKJVlWIlYraT4zJVUxXkczaV0mLiFdRyJG
+MEQ1RTJOXVZXQ2NZIVRtbkJRW089ImxlbiJtVm81UytjLD5PcnJYX0I8SGpwVHM+KyhnXjY/USpv
+MGM+TiVdJ28lVCU6NCVTJzguT3RbbD5ob3A1T1A3Q2FSRyQ+NklNPkFcLz9qZzNtIllALlo5O1Mq
+YkVEMTNwT29cKk1uczFDRllnaGEyUiwkX3AzNVZoNDVmaz5hZ1goYlYmJWkhTjRgNV1QSS9NW2Aq
+RSNdamZWPzQzUihjbypxL0RlL0opWkZYcCVfN2g8Z10wUHJrUypKOF9lSixiKzMrSmpJcjlrIVMj
+MXQnMihIKTNENlhLXS9KZk4iKElwOTNTP2ZHR1lYVS5bSi8jIWtST1lqUEMkcT8rbSQtKHMuQSlb
+S2x0NTIlI1snb2dNJi9CUTYlRzdCVnVWXUpcPzkyVjh0JkhETUBwOVZPT0tRPydYZTQnOz0/Ny9Q
+YSU7bmNXYmZOKzJmJkMzX1NZWyUpO1tlSUUpK19kbDVhUTYkYUMtZTE3R01BTUVWbFZCajtcMzdl
+Jlc9QnBUUThiU1xoOTE1K1wpJylNWj0yIiE3MSMuJzdeWCoqMUlSJk0yaDVfKFgiK2EuOVxOZzlE
+I0crIjVPNyQrNnFISFwvWFs4KCUrMT9Zb0oiRmNETC8hXUZIIUItLmwsSlIlSTteVyx1cHJKdF8t
+ZjRMTilRQjVodShaZiczVCNMPEoqPHJdOltnOFcoYVY6PUJHVHApLm5GLiZXZmMhbU4zQFk1KmFN
+J2lpSyltPXVDPlhOM2EycmNfQF4iJ0dyNjQ2RGg2R3NHUyRuWyEidChVQT5kbFhiRFYjSkYwJ21q
+YWlSIWY5Ji9YIigjSU4rbD0lUUNMUTFxV0ZeY0dMTG89MD4sRztsUzYpVF0oVCdsaFxgPmw5IWhJ
+QmtSc1pkNFwyPVBIKV5IUlw9YzJNSUVoQEZgWVg3OitOVjBhbCI0PlNnOGo8OnQtTlktPjFLPGk6
+LGRIWXVIXjE6WjVFY2xdU00+bDUsO1lNNCp+PgplbmRzdHJlYW0KZW5kb2JqCgp4cmVmCjAgMTAK
+MDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDQyIDAwMDAwIG4gCjAwMDAwMDAwOTAgMDAwMDAg
+biAKMDAwMDAwMDE4NyAwMDAwMCBuIAowMDAwMDAwMjg5IDAwMDAwIG4gCjAwMDAwMDAzOTQgMDAw
+MDAgbiAKMDAwMDAwMDU2OSAwMDAwMCBuIAowMDAwMDAwNjMyIDAwMDAwIG4gCjAwMDAwMDA5MzYg
+MDAwMDAgbiAKMDAwMDAwMDk4OCAwMDAwMCBuIAoKdHJhaWxlcgo8PC9TaXplIDEwL0luZm8gNyAw
+IFIvUm9vdCA2IDAgUi9JRFs8QUI2QkUxMkVGNjBCMURGREFFODI3REUxQjI0RjMzOTQ+PDc5RUU3
+RkM5NTQ5Q0UzOTI4OTU3OUMwRDc3MTZFQjgwPl0+PgpzdGFydHhyZWYKMjI3MAolJUVPRgo=
+
+--===============8709017356627964408==--

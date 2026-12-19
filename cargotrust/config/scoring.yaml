@@ -1,0 +1,23 @@
+# Configuration du moteur de score CargoTrust.
+# Chaque constat apporte des points selon sa gravité, multipliés par le poids de sa catégorie.
+# Agrégation « OU bruité » : score = 100 × (1 − Π(1 − p_i)), p_i = points_i × poids / 100.
+# Le score reste entre 0 et 100 ; chaque contribution est affichée dans le rapport.
+severity_points:
+  info: 0
+  low: 10
+  medium: 25
+  high: 45
+  critical: 70
+category_weights:
+  validators: 1.0
+  forensics: 1.0
+  bec: 1.0
+  email: 1.0
+  language: 0.8
+  extraction: 1.0
+# Ajustements par code de constat (points remplaçant ceux de la gravité), optionnel.
+code_points: {}
+# Seuils de niveau (score >= seuil)
+thresholds:
+  medium: 30
+  high: 60
