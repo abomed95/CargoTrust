@@ -1,6 +1,6 @@
 {
   "dataset": "SYNTHÉTIQUE — données fictives générées (graine fixe), pas des conditions réelles",
-  "generated_at": "2026-12-19T18:29:06",
+  "generated_at": "2026-12-19T18:32:00",
   "threshold": 30,
   "n_documents": 70,
   "n_genuine": 35,
@@ -583,7 +583,7 @@
       "description": "Facture recréée avec des quantités gonflées, arithmétique cohérente, coordonnées inchangées (SYNTHÉTIQUE)"
     }
   ],
-  "mean_elapsed_ms": 4.9,
+  "mean_elapsed_ms": 5.7,
   "documents": [
     {
       "id": "SYNTHETIQUE_G001_invoice_bayrak",

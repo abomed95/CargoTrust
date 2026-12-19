@@ -2,7 +2,7 @@
 
 > **Avertissement.** Tous les chiffres ci-dessous sont obtenus sur un jeu de données **entièrement synthétique**, généré par nos propres scripts (graine fixe). Ils mesurent la cohérence du prototype avec les scénarios que nous avons simulés, **pas** sa performance en conditions réelles. Un générateur et un détecteur écrits par la même équipe partagent les mêmes hypothèses : ces résultats sont donc optimistes par construction.
 
-*Fichier généré automatiquement par `eval/run_eval.py` le 2026-12-19T18:29:06.*
+*Fichier généré automatiquement par `eval/run_eval.py` le 2026-12-19T18:32:00.*
 
 ## Jeu de données
 
@@ -20,7 +20,7 @@
 - Taux de détection : **91 %**
 - Taux de faux positifs : **0 %**
 - Précision : 100 %
-- Temps moyen d'analyse : 4.9 ms par document
+- Temps moyen d'analyse : 5.7 ms par document
 
 ## Détection par type de falsification
 
