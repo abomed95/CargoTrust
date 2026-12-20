@@ -1,0 +1,89 @@
+Return-Path: <facturation@bayrak-logistics.example>
+Received: from mail.bayrak-logistics.example (mail.bayrak-logistics.example
+ [192.0.2.69]) by mx.debrex-import.example; Wed, 09 Sep 2026 14:59:00 -0000
+Authentication-Results: mx.debrex-import.example; spf=pass
+ smtp.mailfrom=bayrak-logistics.example; dkim=pass
+ header.d=bayrak-logistics.example; dmarc=pass
+ header.from=bayrak-logistics.example
+From:
+ Amina Fictive (Bayrak Logistics SARL) <facturation@bayrak-logistics.example>
+To: =?utf-8?q?Comptabilit=C3=A9?= fournisseurs
+ <comptabilite@debrex-import.example>
+Subject: Facture BAY-2026-4853
+Date: Wed, 09 Sep 2026 14:59:00 -0000
+Message-ID: <179770480193.903.14515411456317835074@bayrak-logistics.example>
+X-CargoTrust-Dataset: SYNTHETIQUE
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4347261315834491308=="
+
+--===============4347261315834491308==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bonjour,
+
+Veuillez trouver ci-joint notre facture BAY-2026-4853 relative au B/L RSLNDJ7=
+906212.
+Le r=C3=A8glement est attendu =C3=A0 30 jours, selon nos conditions habituell=
+es.
+
+Cordialement,
+Amina Fictive
+Service facturation =E2=80=94 Bayrak Logistics SARL
+
+[Message SYNTH=C3=89TIQUE =E2=80=94 d=C3=A9monstration CargoTrust]
+
+--===============4347261315834491308==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="BAY-2026-4853.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJcK1wrYKJSBXcml0dGVuIGJ5IE11UERGIDEuMjguNwoKMSAwIG9iago8PC9GMSAy
+IDAgUi9GMiAzIDAgUi9GMyA0IDAgUj4+CmVuZG9iagoKMiAwIG9iago8PC9UeXBlL0ZvbnQvU3Vi
+dHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2EvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05h
+bWUvRjE+PgplbmRvYmoKCjMgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZv
+bnQvSGVsdmV0aWNhLUJvbGQvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05hbWUvRjI+PgplbmRv
+YmoKCjQgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNh
+LU9ibGlxdWUvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5nL05hbWUvRjM+PgplbmRvYmoKCjUgMCBv
+YmoKPDwvVHlwZS9QYWdlL0NvbnRlbnRzIDkgMCBSL01lZGlhQm94WzAgMCA1OTUuMjc1NiA4NDEu
+ODg5OF0vUGFyZW50IDggMCBSL1Jlc291cmNlczw8L0ZvbnQgMSAwIFIvUHJvY1NldFsvUERGL1Rl
+eHQvSW1hZ2VCL0ltYWdlQy9JbWFnZUldPj4vUm90YXRlIDAvVHJhbnM8PD4+Pj4KZW5kb2JqCgo2
+IDAgb2JqCjw8L1R5cGUvQ2F0YWxvZy9QYWdlTW9kZS9Vc2VOb25lL1BhZ2VzIDggMCBSPj4KZW5k
+b2JqCgo3IDAgb2JqCjw8L0F1dGhvcihCYXlyYWsgTG9naXN0aWNzIFNBUkwpL0NyZWF0aW9uRGF0
+ZShEOjIwMjYwOTA5MTI1OTAwKzAzJzAwJykvQ3JlYXRvcihQb3J0RVJQIDQuMiBcKFNZTlRIXDMx
+MVRJUVVFXCkpL0tleXdvcmRzIG51bGwvTW9kRGF0ZShEOjIwMjYwOTA5MTI1OTAwKzAzJzAwJykv
+UHJvZHVjZXIoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpL1N1YmplY3Qo
+dW5zcGVjaWZpZWQpL1RpdGxlKGludm9pY2UgQkFZLTIwMjYtNDg1MyBcKFNZTlRIXDMxMVRJUVVF
+XCkpL1RyYXBwZWQgbnVsbD4+CmVuZG9iagoKOCAwIG9iago8PC9UeXBlL1BhZ2VzL0NvdW50IDEv
+S2lkc1s1IDAgUl0+PgplbmRvYmoKCjkgMCBvYmoKPDwvRmlsdGVyWy9BU0NJSTg1RGVjb2RlL0Zs
+YXRlRGVjb2RlXS9MZW5ndGggMTE3Mj4+CnN0cmVhbQpHYXQ9amdNWWIqJjtLWkYnUV5WNVtWSUJV
+TG0kRGtxQGtjP2owbDMqVFJecl89XDUlSGkwQzc2SUpZJFc6LiUqX0BQKUMlT2kuIlc2azRcUiJA
+JzhBLTk4ayRMPTdwY1BYMFshZUciP0hrOmhmaTRBKkciK2FDX09sTHEkaGpeQ11uLiQ+L0ouSV5b
+Z0o8MyRdX1RmXCsiUTBPOls1XEBJQlE7STE+OSpXO1wiOCFMJl9XPywqOFpZKW1uM1AzSCRRSCtV
+UVpVXlVXYEk7TSFsSThbbChRKmIqR1Qya1pNQDNNKz9SdDo0Rm85VUxEK3FLQzpDQVFwJ3JQb1Uh
+XVo9bUVMPi9dXDdVRGsuJmVTRz5xVEI7OCVHRlpGZGUwSTg9M3EkTWNqcmRcK1A9P3RlNi0pU00h
+XjUpN0JnUTMhXyUvaWBkXjBuRlc7ZThqL3MxUkVEay43Xjw9V2o5Vjt1QmdKOk5SLi4wczxSNUgi
+cCUsPCZXYXJITUI2WkY8Wz1kRi86WjxHPyVLRUEsZ0w5LV1gOW5TMzE3YlNCTy9UNUteaURydVdS
+SSYtPk9VWWVCSHRrS1pobUEzKTpONkMyOEsoNTdASFo8W0ZFbDdoNDYoajMlOlNUOF1abmBUYEBD
+XVZfKEZQLkklUzRMc1o0c05pLSE9cl9uJy1ualZob3QtMDNUO1pYbz5VPyMtcVYzJmxPKzBYM2dQ
+SWskZiNOPzk+LmlFNXBXW3FLRCghJTY/NF5VM1hEN1NWczFtdEQrMVhvZHNWXlFMI1koPVJhdCcs
+MmcyaCRATkdxO2pXPFRzN1VNLzJJZz1PcCUjPSZsbmg2Oi0iXGtcTV9HME80UShaWCVIWSsncjZX
+RnVEVF1qOE0qa05ERiY8RiI0Lzw7OyslQHBwMC46J2gwTEpFXWQtRVknX1dpMzxjTztsKzdgbnIn
+Xi4iZFJqTkM4K2RtRHAuMkRfL0AjckBEYj9LWG80IyMnKl5YVVtuUzFJYFQ7XjQlU2kiRUw1W2cx
+YFo7aWI4S1peK2xgSkRNWT1bRzlBdCdhY2crRzZqO1wyXzFPWVUkO1wpVDo8IUZGU0dsTTV0NCwx
+MFhfMTdWMjgkVl8uXDBMZnEiS09JcG5DUXNtQEhaKTFmcmdsIWE8NWBlcVBEWnFcZVwnPUVMViJo
+Okw2W3RsbSswJiZqPnBjYi8qVyROWC4tNkQ7KVY6cXI6P3Q3YzEtOy10TmA0QVFBQjlqYT8nUGsn
+VDlwK0ZPImw3QFROZFxeOkRiPjltJUNhWTQsaEVoKGdHNzZRJzxsKGhdJTYxVm9nMTAjVDYtVCE1
+czxiVXUoZS9XXC9eX2Bpcmd0bmJFPElxalhnNldQYGxObDoycC83aGRLaylWWEFcTElMUE5ec2RY
+bTtrWFNpUkBgajYwQSZxVHNYUG5gUm5XXHErMDc6JFpjb0QlVjkpM1FDNWhZQF9gaCcuclJHWjRH
+VFAyP1gzTDxjIiRpRCokJkcnMzNrU0VSaVI5UEc5dUY3KD88ZCdpJnNJVjpRWF9tMDxEV041RVxk
+cVFtX0J+PgplbmRzdHJlYW0KZW5kb2JqCgp4cmVmCjAgMTAKMDAwMDAwMDAwMCA2NTUzNSBmIAow
+MDAwMDAwMDQyIDAwMDAwIG4gCjAwMDAwMDAwOTAgMDAwMDAgbiAKMDAwMDAwMDE4NyAwMDAwMCBu
+IAowMDAwMDAwMjg5IDAwMDAwIG4gCjAwMDAwMDAzOTQgMDAwMDAgbiAKMDAwMDAwMDU2OSAwMDAw
+MCBuIAowMDAwMDAwNjMyIDAwMDAwIG4gCjAwMDAwMDA5MzkgMDAwMDAgbiAKMDAwMDAwMDk5MSAw
+MDAwMCBuIAoKdHJhaWxlcgo8PC9TaXplIDEwL0luZm8gNyAwIFIvUm9vdCA2IDAgUi9JRFs8RDgw
+NTQ3QUUxQjNDNjlEODEwMTEwMjE0RTgwOEVBOTE+PDc5ODBERTEyQkQ1Nzc1NjU2NjIxQ0UxNzlE
+NzZGMjg2Pl0+PgpzdGFydHhyZWYKMjI0OQolJUVPRgo=
+
+--===============4347261315834491308==--

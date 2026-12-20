@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+.venv/
+venv/
+build/
+dist/
+# Le jeu synthétique est régénérable (graine fixe) et versionné pour inspection par le jury.
+# data/synthetic/dataset/ est versionné (petit, reproductible)
+# registry.db versionné également
+out/
+.streamlit/secrets.toml

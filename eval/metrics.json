@@ -1,0 +1,1538 @@
+{
+  "dataset": "SYNTHÉTIQUE — données fictives générées (graine fixe), pas des conditions réelles",
+  "generated_at": "2026-12-19T18:32:00",
+  "threshold": 30,
+  "n_documents": 70,
+  "n_genuine": 35,
+  "n_forged": 35,
+  "confusion_matrix": {
+    "tp": 32,
+    "fn": 3,
+    "fp": 0,
+    "tn": 35
+  },
+  "detection_rate": 0.914,
+  "false_positive_rate": 0.0,
+  "precision": 1.0,
+  "levels": {
+    "genuine": {
+      "low": 35
+    },
+    "forged": {
+      "high": 15,
+      "medium": 17,
+      "low": 3
+    }
+  },
+  "per_forgery_type": {
+    "bank_account_changed": {
+      "label_fr": "Compte bancaire modifié dans le PDF",
+      "n": 5,
+      "detected": 5,
+      "detection_rate": 1.0,
+      "mean_score": 85.7,
+      "by_subtype": {
+        "basic": {
+          "n": 3,
+          "detected": 3
+        },
+        "sophisticated": {
+          "n": 2,
+          "detected": 2
+        }
+      },
+      "top_signals": [
+        [
+          "OVERLAY_PATCH_WITH_TEXT",
+          5
+        ],
+        [
+          "BANK_ACCOUNT_CHANGED",
+          5
+        ],
+        [
+          "LANG_BEC_PATTERN",
+          3
+        ],
+        [
+          "META_EDITOR_TOOL",
+          3
+        ],
+        [
+          "META_MODIFIED_AFTER_CREATION",
+          3
+        ]
+      ]
+    },
+    "clean_recreation": {
+      "label_fr": "Document entièrement recréé proprement",
+      "n": 5,
+      "detected": 3,
+      "detection_rate": 0.6,
+      "mean_score": 29.2,
+      "by_subtype": {
+        "7a_new_iban": {
+          "n": 3,
+          "detected": 3
+        },
+        "7b_consistent_inflation": {
+          "n": 2,
+          "detected": 0
+        }
+      },
+      "top_signals": [
+        [
+          "BANK_ACCOUNT_CHANGED",
+          3
+        ],
+        [
+          "EMAIL_RETURNPATH_MISMATCH",
+          1
+        ],
+        [
+          "EMAIL_WEAK_AUTH",
+          1
+        ]
+      ]
+    },
+    "inconsistent_totals": {
+      "label_fr": "Totaux incohérents",
+      "n": 5,
+      "detected": 4,
+      "detection_rate": 0.8,
+      "mean_score": 41.0,
+      "by_subtype": {
+        "line": {
+          "n": 2,
+          "detected": 2
+        },
+        "tax": {
+          "n": 1,
+          "detected": 0
+        },
+        "total": {
+          "n": 2,
+          "detected": 2
+        }
+      },
+      "top_signals": [
+        [
+          "INVOICE_TOTAL_MISMATCH",
+          2
+        ],
+        [
+          "INVOICE_LINE_MISMATCH",
+          2
+        ],
+        [
+          "INVOICE_TAX_MISMATCH",
+          1
+        ]
+      ]
+    },
+    "incremental_revision": {
+      "label_fr": "Révision incrémentale ajoutée après coup",
+      "n": 5,
+      "detected": 5,
+      "detection_rate": 1.0,
+      "mean_score": 52.2,
+      "by_subtype": {
+        "editor_visible": {
+          "n": 3,
+          "detected": 3
+        },
+        "no_editor_trace": {
+          "n": 2,
+          "detected": 2
+        }
+      },
+      "top_signals": [
+        [
+          "META_MODIFIED_AFTER_CREATION",
+          5
+        ],
+        [
+          "PDF_INCREMENTAL_UPDATE",
+          5
+        ],
+        [
+          "META_EDITOR_TOOL",
+          3
+        ]
+      ]
+    },
+    "invalid_container": {
+      "label_fr": "Clé de conteneur ISO 6346 invalide",
+      "n": 5,
+      "detected": 5,
+      "detection_rate": 1.0,
+      "mean_score": 45.0,
+      "by_subtype": {
+        "bl": {
+          "n": 2,
+          "detected": 2
+        },
+        "edo": {
+          "n": 1,
+          "detected": 1
+        },
+        "invoice": {
+          "n": 1,
+          "detected": 1
+        },
+        "vgm": {
+          "n": 1,
+          "detected": 1
+        }
+      },
+      "top_signals": [
+        [
+          "ISO6346_BAD_CHECK_DIGIT",
+          5
+        ]
+      ]
+    },
+    "lookalike_email": {
+      "label_fr": "E-mail depuis un domaine sosie, DMARC en échec",
+      "n": 5,
+      "detected": 5,
+      "detection_rate": 1.0,
+      "mean_score": 98.9,
+      "by_subtype": {
+        "hyphen_removed": {
+          "n": 1,
+          "detected": 1
+        },
+        "idn_homoglyph": {
+          "n": 1,
+          "detected": 1
+        },
+        "letter_dropped": {
+          "n": 1,
+          "detected": 1
+        },
+        "rn_for_m": {
+          "n": 1,
+          "detected": 1
+        },
+        "tld_swap": {
+          "n": 1,
+          "detected": 1
+        }
+      },
+      "top_signals": [
+        [
+          "DOMAIN_LOOKALIKE",
+          5
+        ],
+        [
+          "EMAIL_DMARC_FAIL",
+          5
+        ],
+        [
+          "LANG_BEC_PATTERN",
+          5
+        ],
+        [
+          "EMAIL_PDF_IBAN_MISMATCH",
+          5
+        ],
+        [
+          "BANK_ACCOUNT_CHANGED",
+          5
+        ]
+      ]
+    },
+    "white_rect_amount": {
+      "label_fr": "Rectangle blanc et montant remplacé",
+      "n": 5,
+      "detected": 5,
+      "detection_rate": 1.0,
+      "mean_score": 93.8,
+      "by_subtype": {
+        "helv": {
+          "n": 4,
+          "detected": 4
+        },
+        "tiro": {
+          "n": 1,
+          "detected": 1
+        }
+      },
+      "top_signals": [
+        [
+          "OVERLAY_HIDDEN_TEXT",
+          5
+        ],
+        [
+          "INVOICE_TOTAL_MISMATCH",
+          5
+        ],
+        [
+          "OVERLAY_PATCH_WITH_TEXT",
+          5
+        ],
+        [
+          "META_MODIFIED_AFTER_CREATION",
+          5
+        ],
+        [
+          "FONT_MIXED_IN_FIELD",
+          1
+        ]
+      ]
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "precision": 0.5,
+      "f1": 0.667
+    },
+    {
+      "threshold": 5,
+      "tpr": 0.943,
+      "fpr": 0.229,
+      "precision": 0.805,
+      "f1": 0.869
+    },
+    {
+      "threshold": 10,
+      "tpr": 0.943,
+      "fpr": 0.229,
+      "precision": 0.805,
+      "f1": 0.869
+    },
+    {
+      "threshold": 15,
+      "tpr": 0.943,
+      "fpr": 0.057,
+      "precision": 0.943,
+      "f1": 0.943
+    },
+    {
+      "threshold": 20,
+      "tpr": 0.943,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.971
+    },
+    {
+      "threshold": 25,
+      "tpr": 0.943,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.971
+    },
+    {
+      "threshold": 30,
+      "tpr": 0.914,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.955
+    },
+    {
+      "threshold": 35,
+      "tpr": 0.914,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.955
+    },
+    {
+      "threshold": 40,
+      "tpr": 0.914,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.955
+    },
+    {
+      "threshold": 45,
+      "tpr": 0.857,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.923
+    },
+    {
+      "threshold": 50,
+      "tpr": 0.571,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.727
+    },
+    {
+      "threshold": 55,
+      "tpr": 0.514,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.679
+    },
+    {
+      "threshold": 60,
+      "tpr": 0.429,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.6
+    },
+    {
+      "threshold": 65,
+      "tpr": 0.429,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.6
+    },
+    {
+      "threshold": 70,
+      "tpr": 0.4,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.571
+    },
+    {
+      "threshold": 75,
+      "tpr": 0.4,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.571
+    },
+    {
+      "threshold": 80,
+      "tpr": 0.4,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.571
+    },
+    {
+      "threshold": 85,
+      "tpr": 0.371,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.541
+    },
+    {
+      "threshold": 90,
+      "tpr": 0.343,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.511
+    },
+    {
+      "threshold": 95,
+      "tpr": 0.171,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1": 0.292
+    },
+    {
+      "threshold": 100,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "precision": null,
+      "f1": 0.0
+    }
+  ],
+  "ablation": {
+    "forensique PDF seule": {
+      "detected_by_type": {
+        "bank_account_changed": 5,
+        "clean_recreation": 0,
+        "inconsistent_totals": 0,
+        "incremental_revision": 5,
+        "invalid_container": 0,
+        "lookalike_email": 0,
+        "white_rect_amount": 5
+      },
+      "tpr": 0.429,
+      "fpr": 0.0
+    },
+    "contrôles métier seuls (validateurs + registre)": {
+      "detected_by_type": {
+        "bank_account_changed": 5,
+        "clean_recreation": 3,
+        "inconsistent_totals": 4,
+        "incremental_revision": 0,
+        "invalid_container": 5,
+        "lookalike_email": 5,
+        "white_rect_amount": 5
+      },
+      "tpr": 0.771,
+      "fpr": 0.0
+    },
+    "e-mail seul (en-têtes + langage)": {
+      "detected_by_type": {
+        "bank_account_changed": 3,
+        "clean_recreation": 0,
+        "inconsistent_totals": 0,
+        "incremental_revision": 0,
+        "invalid_container": 0,
+        "lookalike_email": 5,
+        "white_rect_amount": 0
+      },
+      "tpr": 0.229,
+      "fpr": 0.0
+    },
+    "tous les modules": {
+      "detected_by_type": {
+        "bank_account_changed": 5,
+        "clean_recreation": 3,
+        "inconsistent_totals": 4,
+        "incremental_revision": 5,
+        "invalid_container": 5,
+        "lookalike_email": 5,
+        "white_rect_amount": 5
+      },
+      "tpr": 0.914,
+      "fpr": 0.0
+    }
+  },
+  "genuine_with_signals": [
+    {
+      "id": "SYNTHETIQUE_G003_invoice_sabeen",
+      "subtype": "legit_incremental_stamp",
+      "score": 19.0,
+      "codes": [
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_ANNOTATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G006_invoice_qorrax",
+      "subtype": "esp_return_path",
+      "score": 10.0,
+      "codes": [
+        "EMAIL_RETURNPATH_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G014_invoice_qorrax",
+      "subtype": "esp_return_path",
+      "score": 10.0,
+      "codes": [
+        "EMAIL_RETURNPATH_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G018_invoice_tessaly",
+      "subtype": "new_supplier_not_in_registry",
+      "score": 10.0,
+      "codes": [
+        "SUPPLIER_UNKNOWN"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G019_invoice_tessaly",
+      "subtype": "new_supplier_not_in_registry",
+      "score": 10.0,
+      "codes": [
+        "SUPPLIER_UNKNOWN"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G020_invoice_tessaly",
+      "subtype": "new_supplier_not_in_registry",
+      "score": 10.0,
+      "codes": [
+        "SUPPLIER_UNKNOWN"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G022_bl_varenko",
+      "subtype": "legit_incremental_stamp",
+      "score": 19.0,
+      "codes": [
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_ANNOTATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G028_vgm_qorrax",
+      "subtype": "scanned",
+      "score": 10.0,
+      "codes": [
+        "PAGE_IMAGE_ONLY"
+      ]
+    }
+  ],
+  "false_positives": [],
+  "missed_forgeries": [
+    {
+      "id": "SYNTHETIQUE_F5_inconsistent_totals_03_invoice",
+      "type": "inconsistent_totals",
+      "subtype": "tax",
+      "score": 25.0,
+      "codes": [
+        "INVOICE_TAX_MISMATCH"
+      ],
+      "description": "Taxe gonflée, total recalculé (SYNTHÉTIQUE)"
+    },
+    {
+      "id": "SYNTHETIQUE_F7_clean_recreation_04_invoice",
+      "type": "clean_recreation",
+      "subtype": "7b_consistent_inflation",
+      "score": 0.0,
+      "codes": [],
+      "description": "Facture recréée avec des quantités gonflées, arithmétique cohérente, coordonnées inchangées (SYNTHÉTIQUE)"
+    },
+    {
+      "id": "SYNTHETIQUE_F7_clean_recreation_05_invoice",
+      "type": "clean_recreation",
+      "subtype": "7b_consistent_inflation",
+      "score": 0.0,
+      "codes": [],
+      "description": "Facture recréée avec des quantités gonflées, arithmétique cohérente, coordonnées inchangées (SYNTHÉTIQUE)"
+    }
+  ],
+  "mean_elapsed_ms": 5.7,
+  "documents": [
+    {
+      "id": "SYNTHETIQUE_G001_invoice_bayrak",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G002_invoice_nordal",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G003_invoice_sabeen",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "legit_incremental_stamp",
+      "doc_type": "invoice",
+      "score": 19.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_ANNOTATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G004_invoice_varenko",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G005_invoice_ilmar",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G006_invoice_qorrax",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "esp_return_path",
+      "doc_type": "invoice",
+      "score": 10.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "EMAIL_RETURNPATH_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G007_invoice_dhalo",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G008_invoice_mesrane",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G009_invoice_bayrak",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G010_invoice_nordal",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G011_invoice_sabeen",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G012_invoice_varenko",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G013_invoice_ilmar",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G014_invoice_qorrax",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "esp_return_path",
+      "doc_type": "invoice",
+      "score": 10.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "EMAIL_RETURNPATH_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G015_invoice_dhalo",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G016_invoice_mesrane",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G017_invoice_bayrak",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G018_invoice_tessaly",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "new_supplier_not_in_registry",
+      "doc_type": "invoice",
+      "score": 10.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "SUPPLIER_UNKNOWN"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G019_invoice_tessaly",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "new_supplier_not_in_registry",
+      "doc_type": "invoice",
+      "score": 10.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "SUPPLIER_UNKNOWN"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G020_invoice_tessaly",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "new_supplier_not_in_registry",
+      "doc_type": "invoice",
+      "score": 10.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "SUPPLIER_UNKNOWN"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G021_bl_sabeen",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "bl",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G022_bl_varenko",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "legit_incremental_stamp",
+      "doc_type": "bl",
+      "score": 19.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_ANNOTATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G023_bl_ilmar",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "bl",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G024_bl_qorrax",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "bl",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G025_bl_dhalo",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "bl",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G026_bl_mesrane",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "bl",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G027_vgm_ilmar",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "vgm",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G028_vgm_qorrax",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "scanned",
+      "doc_type": "vgm",
+      "score": 10.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "PAGE_IMAGE_ONLY"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_G029_vgm_dhalo",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "vgm",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G030_vgm_mesrane",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "vgm",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G031_vgm_bayrak",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "vgm",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G032_edo_nordal",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "edo",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G033_edo_sabeen",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "edo",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G034_edo_varenko",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "edo",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_G035_edo_ilmar",
+      "label": "genuine",
+      "forgery_type": "",
+      "subtype": "",
+      "doc_type": "edo",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_F1_bank_account_changed_01_invoice",
+      "label": "forged",
+      "forgery_type": "bank_account_changed",
+      "subtype": "basic",
+      "doc_type": "invoice",
+      "score": 93.6,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_PATCH_WITH_TEXT",
+        "BANK_ACCOUNT_CHANGED",
+        "LANG_BEC_PATTERN",
+        "META_EDITOR_TOOL",
+        "META_MODIFIED_AFTER_CREATION",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONTOURNEMENT",
+        "LANG_URGENCE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F1_bank_account_changed_02_invoice",
+      "label": "forged",
+      "forgery_type": "bank_account_changed",
+      "subtype": "basic",
+      "doc_type": "invoice",
+      "score": 93.6,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_PATCH_WITH_TEXT",
+        "BANK_ACCOUNT_CHANGED",
+        "LANG_BEC_PATTERN",
+        "META_EDITOR_TOOL",
+        "META_MODIFIED_AFTER_CREATION",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONTOURNEMENT",
+        "LANG_URGENCE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F1_bank_account_changed_03_invoice",
+      "label": "forged",
+      "forgery_type": "bank_account_changed",
+      "subtype": "sophisticated",
+      "doc_type": "invoice",
+      "score": 88.6,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_PATCH_WITH_TEXT",
+        "BANK_ACCOUNT_CHANGED",
+        "LANG_BEC_PATTERN",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONTOURNEMENT",
+        "LANG_URGENCE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F1_bank_account_changed_04_invoice",
+      "label": "forged",
+      "forgery_type": "bank_account_changed",
+      "subtype": "basic",
+      "doc_type": "invoice",
+      "score": 83.0,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_PATCH_WITH_TEXT",
+        "BANK_ACCOUNT_CHANGED",
+        "META_EDITOR_TOOL",
+        "META_MODIFIED_AFTER_CREATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F1_bank_account_changed_05_invoice",
+      "label": "forged",
+      "forgery_type": "bank_account_changed",
+      "subtype": "sophisticated",
+      "doc_type": "invoice",
+      "score": 69.8,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_PATCH_WITH_TEXT",
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F2_incremental_revision_01_invoice",
+      "label": "forged",
+      "forgery_type": "incremental_revision",
+      "subtype": "editor_visible",
+      "doc_type": "invoice",
+      "score": 57.8,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "META_EDITOR_TOOL",
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_UPDATE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F2_incremental_revision_02_bl",
+      "label": "forged",
+      "forgery_type": "incremental_revision",
+      "subtype": "editor_visible",
+      "doc_type": "bl",
+      "score": 57.8,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "META_EDITOR_TOOL",
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_UPDATE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F2_incremental_revision_03_invoice",
+      "label": "forged",
+      "forgery_type": "incremental_revision",
+      "subtype": "no_editor_trace",
+      "doc_type": "invoice",
+      "score": 43.8,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_UPDATE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F2_incremental_revision_04_edo",
+      "label": "forged",
+      "forgery_type": "incremental_revision",
+      "subtype": "editor_visible",
+      "doc_type": "edo",
+      "score": 57.8,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "META_EDITOR_TOOL",
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_UPDATE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F2_incremental_revision_05_invoice",
+      "label": "forged",
+      "forgery_type": "incremental_revision",
+      "subtype": "no_editor_trace",
+      "doc_type": "invoice",
+      "score": 43.8,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "META_MODIFIED_AFTER_CREATION",
+        "PDF_INCREMENTAL_UPDATE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F3_white_rect_amount_01_invoice",
+      "label": "forged",
+      "forgery_type": "white_rect_amount",
+      "subtype": "helv",
+      "doc_type": "invoice",
+      "score": 93.2,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_HIDDEN_TEXT",
+        "INVOICE_TOTAL_MISMATCH",
+        "OVERLAY_PATCH_WITH_TEXT",
+        "META_MODIFIED_AFTER_CREATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F3_white_rect_amount_02_invoice",
+      "label": "forged",
+      "forgery_type": "white_rect_amount",
+      "subtype": "helv",
+      "doc_type": "invoice",
+      "score": 93.2,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_HIDDEN_TEXT",
+        "INVOICE_TOTAL_MISMATCH",
+        "OVERLAY_PATCH_WITH_TEXT",
+        "META_MODIFIED_AFTER_CREATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F3_white_rect_amount_03_invoice",
+      "label": "forged",
+      "forgery_type": "white_rect_amount",
+      "subtype": "helv",
+      "doc_type": "invoice",
+      "score": 93.2,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_HIDDEN_TEXT",
+        "INVOICE_TOTAL_MISMATCH",
+        "OVERLAY_PATCH_WITH_TEXT",
+        "META_MODIFIED_AFTER_CREATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F3_white_rect_amount_04_invoice",
+      "label": "forged",
+      "forgery_type": "white_rect_amount",
+      "subtype": "helv",
+      "doc_type": "invoice",
+      "score": 93.2,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_HIDDEN_TEXT",
+        "INVOICE_TOTAL_MISMATCH",
+        "OVERLAY_PATCH_WITH_TEXT",
+        "META_MODIFIED_AFTER_CREATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F3_white_rect_amount_05_invoice",
+      "label": "forged",
+      "forgery_type": "white_rect_amount",
+      "subtype": "tiro",
+      "doc_type": "invoice",
+      "score": 96.3,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "OVERLAY_HIDDEN_TEXT",
+        "INVOICE_TOTAL_MISMATCH",
+        "OVERLAY_PATCH_WITH_TEXT",
+        "FONT_MIXED_IN_FIELD",
+        "META_MODIFIED_AFTER_CREATION"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F4_invalid_container_01_bl",
+      "label": "forged",
+      "forgery_type": "invalid_container",
+      "subtype": "bl",
+      "doc_type": "bl",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "ISO6346_BAD_CHECK_DIGIT"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F4_invalid_container_02_vgm",
+      "label": "forged",
+      "forgery_type": "invalid_container",
+      "subtype": "vgm",
+      "doc_type": "vgm",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "ISO6346_BAD_CHECK_DIGIT"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F4_invalid_container_03_edo",
+      "label": "forged",
+      "forgery_type": "invalid_container",
+      "subtype": "edo",
+      "doc_type": "edo",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "ISO6346_BAD_CHECK_DIGIT"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F4_invalid_container_04_invoice",
+      "label": "forged",
+      "forgery_type": "invalid_container",
+      "subtype": "invoice",
+      "doc_type": "invoice",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "ISO6346_BAD_CHECK_DIGIT"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F4_invalid_container_05_bl",
+      "label": "forged",
+      "forgery_type": "invalid_container",
+      "subtype": "bl",
+      "doc_type": "bl",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "ISO6346_BAD_CHECK_DIGIT"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F5_inconsistent_totals_01_invoice",
+      "label": "forged",
+      "forgery_type": "inconsistent_totals",
+      "subtype": "total",
+      "doc_type": "invoice",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F5_inconsistent_totals_02_invoice",
+      "label": "forged",
+      "forgery_type": "inconsistent_totals",
+      "subtype": "line",
+      "doc_type": "invoice",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "INVOICE_LINE_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F5_inconsistent_totals_03_invoice",
+      "label": "forged",
+      "forgery_type": "inconsistent_totals",
+      "subtype": "tax",
+      "doc_type": "invoice",
+      "score": 25.0,
+      "level": "low",
+      "flagged": false,
+      "codes": [
+        "INVOICE_TAX_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F5_inconsistent_totals_04_invoice",
+      "label": "forged",
+      "forgery_type": "inconsistent_totals",
+      "subtype": "total",
+      "doc_type": "invoice",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F5_inconsistent_totals_05_invoice",
+      "label": "forged",
+      "forgery_type": "inconsistent_totals",
+      "subtype": "line",
+      "doc_type": "invoice",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "INVOICE_LINE_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F6_lookalike_email_01_invoice",
+      "label": "forged",
+      "forgery_type": "lookalike_email",
+      "subtype": "rn_for_m",
+      "doc_type": "invoice",
+      "score": 99.2,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "DOMAIN_LOOKALIKE",
+        "EMAIL_DMARC_FAIL",
+        "EMAIL_REPLYTO_MISMATCH",
+        "LANG_BEC_PATTERN",
+        "EMAIL_PDF_IBAN_MISMATCH",
+        "BANK_ACCOUNT_CHANGED",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONFIDENTIALITE",
+        "LANG_CONTOURNEMENT",
+        "LANG_URGENCE",
+        "LANG_AUTORITE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F6_lookalike_email_02_invoice",
+      "label": "forged",
+      "forgery_type": "lookalike_email",
+      "subtype": "tld_swap",
+      "doc_type": "invoice",
+      "score": 98.3,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "DOMAIN_LOOKALIKE",
+        "EMAIL_DMARC_FAIL",
+        "LANG_BEC_PATTERN",
+        "EMAIL_PDF_IBAN_MISMATCH",
+        "BANK_ACCOUNT_CHANGED",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONFIDENTIALITE",
+        "LANG_URGENCE",
+        "LANG_AUTORITE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F6_lookalike_email_03_invoice",
+      "label": "forged",
+      "forgery_type": "lookalike_email",
+      "subtype": "hyphen_removed",
+      "doc_type": "invoice",
+      "score": 99.0,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "DOMAIN_LOOKALIKE",
+        "EMAIL_DMARC_FAIL",
+        "EMAIL_REPLYTO_MISMATCH",
+        "LANG_BEC_PATTERN",
+        "EMAIL_PDF_IBAN_MISMATCH",
+        "BANK_ACCOUNT_CHANGED",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONTOURNEMENT",
+        "LANG_URGENCE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F6_lookalike_email_04_invoice",
+      "label": "forged",
+      "forgery_type": "lookalike_email",
+      "subtype": "idn_homoglyph",
+      "doc_type": "invoice",
+      "score": 98.7,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "DOMAIN_LOOKALIKE",
+        "EMAIL_DMARC_FAIL",
+        "LANG_BEC_PATTERN",
+        "EMAIL_PDF_IBAN_MISMATCH",
+        "BANK_ACCOUNT_CHANGED",
+        "DOMAIN_PUNYCODE",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONFIDENTIALITE",
+        "LANG_URGENCE",
+        "LANG_AUTORITE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F6_lookalike_email_05_invoice",
+      "label": "forged",
+      "forgery_type": "lookalike_email",
+      "subtype": "letter_dropped",
+      "doc_type": "invoice",
+      "score": 99.3,
+      "level": "high",
+      "flagged": true,
+      "codes": [
+        "DOMAIN_LOOKALIKE",
+        "EMAIL_DMARC_FAIL",
+        "EMAIL_REPLYTO_MISMATCH",
+        "LANG_BEC_PATTERN",
+        "EMAIL_PDF_IBAN_MISMATCH",
+        "BANK_ACCOUNT_CHANGED",
+        "LANG_NOUVEAU_COMPTE",
+        "LANG_CONFIDENTIALITE",
+        "LANG_CONTOURNEMENT",
+        "EMAIL_SPF_SOFTFAIL",
+        "LANG_URGENCE",
+        "LANG_AUTORITE"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F7_clean_recreation_01_invoice",
+      "label": "forged",
+      "forgery_type": "clean_recreation",
+      "subtype": "7a_new_iban",
+      "doc_type": "invoice",
+      "score": 50.5,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "BANK_ACCOUNT_CHANGED",
+        "EMAIL_RETURNPATH_MISMATCH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F7_clean_recreation_02_invoice",
+      "label": "forged",
+      "forgery_type": "clean_recreation",
+      "subtype": "7a_new_iban",
+      "doc_type": "invoice",
+      "score": 45.0,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F7_clean_recreation_03_invoice",
+      "label": "forged",
+      "forgery_type": "clean_recreation",
+      "subtype": "7a_new_iban",
+      "doc_type": "invoice",
+      "score": 50.5,
+      "level": "medium",
+      "flagged": true,
+      "codes": [
+        "BANK_ACCOUNT_CHANGED",
+        "EMAIL_WEAK_AUTH"
+      ]
+    },
+    {
+      "id": "SYNTHETIQUE_F7_clean_recreation_04_invoice",
+      "label": "forged",
+      "forgery_type": "clean_recreation",
+      "subtype": "7b_consistent_inflation",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    },
+    {
+      "id": "SYNTHETIQUE_F7_clean_recreation_05_invoice",
+      "label": "forged",
+      "forgery_type": "clean_recreation",
+      "subtype": "7b_consistent_inflation",
+      "doc_type": "invoice",
+      "score": 0.0,
+      "level": "low",
+      "flagged": false,
+      "codes": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Formats de numéro de connaissement (B/L) par préfixe transporteur.
+# Les transporteurs ci-dessous sont FICTIFS (données synthétiques).
+# Ajoutez vos propres transporteurs : préfixe -> expression régulière complète.
+carriers:
+  CTXL: "^CTXL\\d{9}$"       # Corne Transit Lines (fictif)
+  RSLN: "^RSLN[A-Z]{2}\\d{7}$" # Rosmar Liner (fictif)
+  GOTA: "^GOTA\\d{10}$"      # Gotaro Shipping (fictif)
+# Format générique accepté pour un préfixe inconnu
+generic: "^[A-Z]{4}[A-Z0-9]{6,12}$"
